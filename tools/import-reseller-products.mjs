@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const API_BASE = "https://reseller.ado-besoft.com";
+const WITHDRAWN_SOURCE_IDS = new Set([43, 44]);
 const PRICING_TIERS = [
   { maxGc: 3, multiplier: 6 },
   { maxGc: 10, multiplier: 4 },
@@ -181,7 +182,8 @@ if (sourceProducts.length !== 91) {
 await mkdir(new URL("../assets/catalog/", import.meta.url), { recursive: true });
 await mkdir(new URL("../data/", import.meta.url), { recursive: true });
 
-const normalized = sourceProducts.map((source) => {
+const activeProducts = sourceProducts.filter((source) => !WITHDRAWN_SOURCE_IDS.has(Number(source.id)));
+const normalized = activeProducts.map((source) => {
   const name = cleanName(source.name);
   const slug = `reseller-${source.id}-${slugify(name)}`;
   const category = CATEGORY_MAP[source.category] || cleanName(source.category) || "Digital Products";

@@ -886,68 +886,6 @@ const RESELLER_PRODUCTS = [
     "image": "assets/catalog/reseller-38-us-apple-id-exclusive.webp"
   },
   {
-    "slug": "reseller-43-canva-edu-pro-admin-500-invitations",
-    "name": "Canva Edu Pro Admin (500 invitations)",
-    "category": "Design Tools",
-    "sourceCategory": "Design Tools",
-    "sourceId": 43,
-    "badge": "Canva Edu Pro",
-    "version": "Digital Product",
-    "term": "1 Year",
-    "price": "US$36.40",
-    "priceMin": 36.4,
-    "priceMax": 36.4,
-    "summary": "Canva Edu Pro Admin (500 invitations) digital product inquiry with 1 Year option. Confirm requirements, compatibility, delivery, warranty, and availability before payment.",
-    "alibaba": "",
-    "contactOnly": true,
-    "delivery": "Digital delivery; an account email may be required after confirmation",
-    "available": true,
-    "availableCount": 7,
-    "requiresEmail": true,
-    "warrantyType": "confirm-before-order",
-    "warrantyDays": null,
-    "options": [
-      {
-        "term": "1 Year",
-        "monthCode": 12,
-        "priceUsd": 36.4,
-        "availableCount": 7
-      }
-    ],
-    "image": "assets/catalog/reseller-43-canva-edu-pro-admin-500-invitations.webp"
-  },
-  {
-    "slug": "reseller-44-canva-pro-accounts",
-    "name": "Canva Pro accounts",
-    "category": "Design Tools",
-    "sourceCategory": "Design Tools",
-    "sourceId": 44,
-    "badge": "Canva Pro accounts",
-    "version": "Digital Subscription",
-    "term": "1 Year",
-    "price": "US$19.84",
-    "priceMin": 19.84,
-    "priceMax": 19.84,
-    "summary": "Canva Pro accounts digital product inquiry with 1 Year option. Confirm requirements, compatibility, delivery, warranty, and availability before payment.",
-    "alibaba": "",
-    "contactOnly": true,
-    "delivery": "Digital delivery after availability and order confirmation",
-    "available": true,
-    "availableCount": 10,
-    "requiresEmail": false,
-    "warrantyType": "confirm-before-order",
-    "warrantyDays": null,
-    "options": [
-      {
-        "term": "1 Year",
-        "monthCode": 12,
-        "priceUsd": 19.84,
-        "availableCount": 10
-      }
-    ],
-    "image": "assets/catalog/reseller-44-canva-pro-accounts.webp"
-  },
-  {
     "slug": "reseller-45-linkedin-business-full-12-months",
     "name": "LinkedIn Business - Full 12 Months",
     "category": "Professional Growth",
