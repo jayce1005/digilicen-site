@@ -346,12 +346,12 @@ const INFO_PAGES = [
     description: "Compare Autodesk license inquiry prices for AutoCAD, Revit, Civil 3D, Inventor, Maya, Fusion 360, Navisworks, and Autodesk collections.",
     heading: "Autodesk license price list",
     intro: "Compare Autodesk software license inquiry options by product, term, workflow, and listed price before contacting DIGILICEN.",
-    relatedProducts: ["autocad", "autocad-lt", "revit", "civil-3d", "inventor", "fusion-360", "maya", "navisworks", "aec-collection"],
+    relatedProducts: ["autocad", "autocad-lt", "revit", "civil-3d", "inventor", "fusion-360", "maya", "3ds-max", "navisworks", "aec-collection"],
     sections: [
       {
         heading: "Autodesk products customers compare most",
         paragraphs: [
-          "Autodesk buyers often compare AutoCAD, AutoCAD LT, Revit, Civil 3D, Inventor, Fusion 360, Maya, Navisworks, and Autodesk collection options before ordering.",
+          "For a visualization project, check which application the client expects at handoff. If the deliverable is an editable 3ds Max scene, specify 3ds Max and the project version in your quote request. If you only need to deliver rendered images, tell us which application your team already uses.",
           "The right Autodesk license inquiry depends on workflow: drafting, BIM, civil engineering, mechanical design, product design, visualization, or project coordination."
         ]
       },
