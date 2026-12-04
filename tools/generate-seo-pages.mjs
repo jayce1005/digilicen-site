@@ -5,7 +5,6 @@ const SITE_URL = "https://digilicen.com";
 const SITE_NAME = "DIGILICEN";
 const EMAIL = "digilicen@outlook.com";
 const WHATSAPP = "https://wa.me/8619928777176";
-const LASTMOD = "2026-11-23";
 const SOURCE = await readFile(new URL("../app.js", import.meta.url), "utf8");
 const RESELLER_SOURCE = await readFile(new URL("../reseller-products.js", import.meta.url), "utf8");
 
@@ -342,6 +341,7 @@ const INFO_PAGES = [
   },
   {
     slug: "autodesk-license-price-list",
+    lastmod: "2026-12-02",
     title: "Autodesk License Price List | DIGILICEN",
     description: "Compare Autodesk license inquiry prices for AutoCAD, Revit, Civil 3D, Inventor, Maya, Fusion 360, Navisworks, and Autodesk collections.",
     heading: "Autodesk license price list",
@@ -3871,7 +3871,7 @@ function blogPage(post) {
     description: post.description,
     image: `${SITE_URL}/${heroImage}`,
     datePublished: post.date,
-    dateModified: LASTMOD,
+    dateModified: post.lastmod,
     author: {
       "@type": "Organization",
       name: SITE_NAME,
@@ -4228,6 +4228,7 @@ function sitemapXml() {
     },
     ...INFO_PAGES.map((page) => ({
       loc: infoPageUrl(page),
+      lastmod: page.lastmod,
       priority: "0.8",
       image: `${SITE_URL}/assets/hero-license.jpg`,
       imageTitle: page.heading,
@@ -4249,6 +4250,7 @@ function sitemapXml() {
     },
     ...BLOG_POSTS.map((post) => ({
       loc: blogUrl(post),
+      lastmod: post.lastmod,
       priority: "0.7",
       image: `${SITE_URL}/${webImage(post.heroImage)}`,
       imageTitle: post.title,
@@ -4268,8 +4270,7 @@ function sitemapXml() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.map((url) => `  <url>
-    <loc>${escapeXml(url.loc)}</loc>
-    <lastmod>${url.lastmod || LASTMOD}</lastmod>
+    <loc>${escapeXml(url.loc)}</loc>${url.lastmod ? `\n    <lastmod>${url.lastmod}</lastmod>` : ""}
     <changefreq>weekly</changefreq>
     <priority>${url.priority}</priority>
     <image:image>

@@ -3,7 +3,6 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://digilicen.com/</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,7 +13,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/about</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -25,7 +23,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/payment-and-delivery</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -36,7 +33,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/order-support-policy</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -47,7 +43,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/contact</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -58,7 +53,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/faq</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -69,7 +63,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/software-license-price-list</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -80,7 +73,7 @@
   </url>
   <url>
     <loc>https://digilicen.com/autodesk-license-price-list</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -91,7 +84,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/adobe-creative-cloud-price-list</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -102,7 +94,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/autodesk-software-licenses</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -113,7 +104,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/adobe-creative-cloud-subscription</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -124,7 +114,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/autocad-engineering-software-licenses</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -135,7 +124,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/developer-tools-software-licenses</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -146,7 +134,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/research-reference-software-licenses</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -157,7 +144,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/design-tools-digital-products</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -168,7 +154,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/microsoft-office-windows-licenses</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -179,7 +164,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/professional-growth-digital-products</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -190,7 +174,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/ai-tools-subscriptions</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -201,7 +184,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/vpn-tools-subscriptions</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -212,7 +194,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/categories/remote-access-software</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -223,7 +204,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -234,7 +214,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/how-to-buy-genuine-autodesk-software-licenses-online</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -245,7 +224,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-commercial-license-vs-autocad-lt</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -256,7 +234,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-terms</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -267,7 +244,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/digital-software-license-delivery-process</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -278,7 +254,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/paypal-invoice-software-license-purchases</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -289,7 +264,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/alibaba-payment-software-license-orders</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -300,7 +274,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autodesk-aec-collection-vs-individual-licenses</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -311,7 +284,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/what-to-check-before-buying-autocad-license</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -322,7 +294,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/revit-commercial-license-buying-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -333,7 +304,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/fusion-360-vs-inventor-license-inquiry</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -344,7 +314,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/business-software-license-procurement-checklist</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -355,7 +324,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/software-license-delivery-questions-to-ask</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -366,7 +334,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/jetbrains-ai-assistant-all-products-pack-activation-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -377,7 +344,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/best-software-licenses-for-cad-teams</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -388,7 +354,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/what-information-needed-before-software-license-activation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -399,7 +364,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/paypal-invoice-vs-alibaba-payment-software-license</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -410,7 +374,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/how-fast-is-digital-software-license-delivery</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -421,7 +384,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/developer-tools-license-procurement-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -432,7 +394,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-license-price-guide-2026</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -443,7 +404,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-paypal-invoice-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -454,7 +414,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autodesk-license-for-small-business</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -465,7 +424,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/software-license-inquiry-email-template</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -476,7 +434,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/endnote-license-key-windows-mac-installation-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -487,7 +444,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/nvivo-license-key-windows-mac-qualitative-analysis-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -498,7 +454,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/civil-infrastructure-software-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -509,7 +464,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/nvivo-vs-endnote-research-software-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -520,7 +474,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/maya-3ds-max-visualization-software-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -531,7 +484,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-specialized-toolsets-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -542,7 +494,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/revit-vs-revit-lt-bim-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -553,7 +504,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/navisworks-recap-pro-construction-coordination-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -564,7 +514,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/cad-data-cleanup-mapping-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -575,7 +524,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/manufacturing-cad-license-procurement-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -586,7 +534,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/creative-developer-tools-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -597,7 +544,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/architecture-design-software-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -608,7 +554,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/research-lab-software-license-procurement-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -619,7 +564,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/windows-mac-software-license-inquiry-checklist</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -630,7 +574,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/software-license-activation-support-checklist</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -641,7 +584,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/subscription-vs-perpetual-software-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -652,7 +594,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/multi-user-software-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -663,7 +604,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/remote-installation-support-endnote-nvivo-license-keys</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -674,7 +614,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/nvivo-interview-coding-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -685,7 +624,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/jetbrains-ai-assistant-coding-workflow-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -696,7 +634,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-electrical-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -707,7 +644,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-mep-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -718,7 +654,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-plant-3d-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -729,7 +664,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autocad-mechanical-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -740,7 +674,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/autodesk-inventor-license-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -751,7 +684,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-1-month-subscription-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -762,7 +694,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-windows-mac-subscription-checklist</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -773,7 +704,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-account-email-activation-support-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -784,7 +714,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-checklist-creative-teams</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -795,7 +724,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-6-month-subscription-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -806,7 +734,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-alibaba-payment-digital-delivery-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -817,7 +744,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-3-month-subscription-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -828,7 +754,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-1-year-subscription-inquiry-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -839,7 +764,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-expiry-renewal-planning-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -850,7 +774,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-digital-delivery-start-date-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -861,7 +784,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-freelancers</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -872,7 +794,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-marketing-campaigns</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -883,7 +804,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-video-editing-projects</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -894,7 +814,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-photography-projects</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -905,7 +824,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-graphic-design-projects</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -916,7 +834,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-web-ui-design-projects</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -927,7 +844,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-pdf-document-workflows</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -938,7 +854,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-print-packaging-design</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -949,7 +864,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-ecommerce-product-content</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -960,7 +874,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-motion-graphics-animation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -971,7 +884,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-multilingual-content-localization</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -982,7 +894,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-social-media-content</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -993,7 +904,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/adobe-creative-cloud-subscription-guide-for-podcast-audio-production</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1004,7 +914,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/microsoft-office-2021-vs-2019-windows-mac-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1015,7 +924,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/blog/anydesk-solo-vs-standard-vs-advanced-license-guide</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1026,7 +934,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/adobe-1-year</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1037,7 +944,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/adobe-6-month</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1048,7 +954,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/adobe-3-month</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1059,7 +964,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/adobe-1-month</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1070,7 +974,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/infraworks</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1081,7 +984,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/recap-pro</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1092,7 +994,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/autocad-architecture</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1103,7 +1004,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/navisworks</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1114,7 +1014,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/fusion-360</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1125,7 +1024,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/inventor</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1136,7 +1034,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/maya</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1158,7 +1055,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/civil-3d</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1169,7 +1065,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/revit</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1180,7 +1075,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/plant-3d</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1191,7 +1085,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/dwg-history</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1202,7 +1095,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/electrical</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1213,7 +1105,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/map-3d</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1224,7 +1115,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/autocad-lt</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1235,7 +1125,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/revit-lt</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1246,7 +1135,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/bim-collection</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1257,7 +1145,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/raster-design</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1279,7 +1166,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/mep</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1290,7 +1176,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/autocad-mechanical</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1301,7 +1186,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/autocad</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1312,7 +1196,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/jetbrains-ai-assistant-all-products-6-month</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1323,7 +1206,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/endnote-2025-21-20-x9-license-key</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1334,7 +1216,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/nvivo-15-license-key-windows-mac</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1345,7 +1226,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/nvivo-14-license-key-windows-mac</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1356,7 +1236,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-2-adobe-team-version-accounts-provided-by-the-seller</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1367,7 +1246,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-4-adobe-acrobat-standard-dc-key</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1378,7 +1256,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-5-adobe-substance-3d-collection-key</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1389,7 +1266,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-6-capcut-pro-accounts-with-full-warranty</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1400,7 +1276,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-12-autodesk-admin-250-invite-01-year</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1411,7 +1286,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-13-autodesk-admin-3000-invite-03-years-warranty-6-month</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1422,7 +1296,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-14-microsoft-office-professional-plus-2021-key-activate-by-telephone</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1433,7 +1306,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-16-windows-11-pro-retail-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1444,7 +1316,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-17-microsoft-office-365-1-year-1-personal-ready-account</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1455,7 +1326,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-18-microsoft-office-2021-professional-plus-5-pc-keys-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1466,7 +1336,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-19-windows-10-pro-retail-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1477,7 +1346,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-20-windows-10-pro-oem-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1488,7 +1356,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-22-autodesk-commercial-flex-aec-all-apps</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1499,7 +1366,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-32-windows-10-home-oem-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1510,7 +1376,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-45-linkedin-business-full-12-months</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1521,7 +1386,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-46-linkedin-career-full-12-months</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1532,7 +1396,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-124-autodesk-commercial-flex-aec-any-single-software</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1543,7 +1406,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-251-adobe-acrobat-pro-monthly-subscription-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1554,7 +1416,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-261-jetbrains-educational-pack-1-year-subscription</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1565,7 +1426,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-262-figma-edu-ready-made-account-1-2-years</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1576,7 +1436,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-266-notion-plus-12m</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1587,7 +1446,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-267-adobe-express-12m</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1598,7 +1456,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-270-ovepdf-premium-1yr</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1609,7 +1466,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-271-adobe-acrobat-2020-lifetime-serial-number-windows</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1620,7 +1476,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-273-adobe-photoshop-plugins-seedance-image-2-0-nano-banana-pro-1000-credits</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1631,7 +1486,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-274-adobe-photoshop-plugins-seedance-image-2-0-nano-banana-pro-5000-credits</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1642,7 +1496,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-275-adobe-photoshop-plugins-seedance-image-2-0-nano-banana-pro-10000-credits</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1653,7 +1506,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-276-adobe-photoshop-plugins-seedance-image-2-0-nano-banana-pro-20000-credits</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1664,7 +1516,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-278-miro-lifetime-panel-100-invite</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1675,7 +1526,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-281-edx-premium-12months</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1686,7 +1536,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-282-avira-prime-3-months</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1697,7 +1546,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-283-framer-ai-1-year</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1708,7 +1556,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-286-duolingo-super-12m</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1719,7 +1566,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-291-adobe-acrobat-pro-2022-lifetime-license-key-1-pc-windows</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1730,7 +1576,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-292-adobe-photoshop-2021-pre-activated-windows</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1741,7 +1586,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-295-chatgpt-plus-1-months-account-exclusive-account</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1752,7 +1596,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-296-adobe-individual-accounts-activated-using-a-redemption-code-very-stable-</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1763,7 +1606,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-297-microsoft-office-2021-professional-plus-1-pc-keys-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1774,7 +1616,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-298-microsoft-office-2019-professional-plus-1-pc-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1785,7 +1626,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-299-microsoft-office-2019-home-and-business-for-mac-1-mac-key-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1796,7 +1636,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-300-microsoft-visio-2024-account-binding-global</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1807,7 +1646,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-301-zoom-pro-28-days-full-warranty</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1818,7 +1656,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-302-coreldraw-graphics-suite-and-technical-suite-lifetime-license-tech-17-24</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1829,7 +1666,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-303-coreldraw-graphics-suite-and-technical-suite-lifetime-license-tech-2025-</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1840,7 +1676,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-304-coreldraw-graphics-suite-and-technical-suite-lifetime-license-graphic-20</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1851,7 +1686,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-305-coreldraw-graphics-suite-and-technical-suite-lifetime-license-graphic-20</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1862,7 +1696,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-306-coreldraw-graphics-suite-and-technical-suite-lifetime-license-std-20-21-</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1873,7 +1706,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-307-coreldraw-graphics-suite-and-technical-suite-lifetime-license-graphic-20</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1884,7 +1716,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-308-coreldraw-graphics-suite-and-technical-suite-lifetime-license-std-2026-w</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1895,7 +1726,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-309-anydesk-1-year-license-solo-remote-activation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1906,7 +1736,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-310-anydesk-1-year-license-standard-remote-activation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1917,7 +1746,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-311-anydesk-1-year-license-advanced-remote-activation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1928,7 +1756,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-312-bluebeam-revu-extreme-20-3-perpetual-license-key-windows</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1939,7 +1766,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-313-bolt-new-pro-12-months-official-coupon-code-activation-on-your-account</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1950,7 +1776,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-314-chatprd-pro-12-months-official-coupon-code-activation-on-your-account</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1961,7 +1786,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-315-envato-elements-subscription</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1972,7 +1796,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-316-freepik-subscription</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1983,7 +1806,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-317-adobe-individual-accounts-activated-using-a-credit-card-very-stable-and-</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1994,7 +1816,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-318-lovable-pro-lite</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2005,7 +1826,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-319-adobe-photoshop-plugins-seedance-image-2-0-nano-banana-pro-1000-credits</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2016,7 +1836,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-320-trimble-sketchup-pro-personal-email-activation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2027,7 +1846,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-321-trimble-sketchup-studio-personal-email-activation</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2038,7 +1856,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-323-kling-ai-pro-accounts-3-300-credits-30-days-validity-7-days-warranty</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2049,7 +1866,6 @@
   </url>
   <url>
     <loc>https://digilicen.com/products/reseller-326-adobe-creative-cloud-higher-education-version-stock-premium-1-year-full-</loc>
-    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
