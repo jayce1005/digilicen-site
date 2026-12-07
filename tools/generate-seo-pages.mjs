@@ -2946,6 +2946,9 @@ function priceValue(product) {
 }
 
 function productOffers(product, canonical) {
+  const availability = typeof product.available === "boolean"
+    ? `https://schema.org/${product.available ? "InStock" : "OutOfStock"}`
+    : undefined;
   const seller = {
     "@type": "Organization",
     name: SITE_NAME,
@@ -2959,7 +2962,7 @@ function productOffers(product, canonical) {
       lowPrice: product.priceMin,
       highPrice: product.priceMax,
       offerCount: product.options.length,
-      availability: product.available ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+      availability,
       seller
     };
   }
@@ -2968,7 +2971,7 @@ function productOffers(product, canonical) {
     url: canonical,
     priceCurrency: "USD",
     price: priceValue(product),
-    availability: product.available === false ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
+    availability,
     seller
   };
 }
