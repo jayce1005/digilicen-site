@@ -3284,10 +3284,10 @@ function productPage(product) {
     url: canonical,
     image: `${SITE_URL}/${image}`,
     description,
-    brand: {
+    brand: ["Adobe", "Autodesk"].includes(product.category) ? {
       "@type": "Brand",
       name: product.category
-    },
+    } : undefined,
     category: "Software license",
     sku: product.slug,
     itemCondition: "https://schema.org/NewCondition",
