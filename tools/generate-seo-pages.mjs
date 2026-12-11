@@ -3105,11 +3105,13 @@ function relatedProducts(product) {
 }
 
 function relatedPostsForProduct(product) {
-  const direct = BLOG_POSTS.filter((post) => post.related.includes(product.slug));
+  const namedGuide = (post) => `-${post.slug}-`.includes(`-${product.slug}-`);
+  const direct = BLOG_POSTS.filter((post) => post.related.includes(product.slug))
+    .sort((a, b) => Number(namedGuide(b)) - Number(namedGuide(a)));
   const category = BLOG_POSTS.filter((post) => {
     const categoryMatch = post.category.toLowerCase().includes(product.category.toLowerCase().split(" ")[0]);
-    const nameMatch = post.title.toLowerCase().includes(product.name.split(" ")[0].toLowerCase());
-    return !direct.includes(post) && (categoryMatch || nameMatch);
+    const nameMatch = namedGuide(post);
+    return !direct.includes(post) && (nameMatch || (!direct.length && categoryMatch));
   });
   return [...direct, ...category].slice(0, 4);
 }
