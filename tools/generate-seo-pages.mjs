@@ -68,9 +68,9 @@ const CATEGORY_PAGES = [
     slug: "research-reference-software-licenses",
     name: "Research and Reference Software Licenses",
     title: "Research Software Licenses | NVivo, EndNote | DIGILICEN",
-    description: "Research and reference software license inquiries from DIGILICEN, including NVivo 15, NVivo 14, NVivo 12 by inquiry, and EndNote for Windows and Mac.",
-    heading: "Research and reference software license inquiries",
-    intro: "Browse research software license options for qualitative analysis, reference management, bibliography workflows, Windows and Mac users, and remote installation support.",
+    description: "Compare EndNote and NVivo license options for Windows and Mac. See listed prices for EndNote, NVivo 14 and NVivo 15, or request a quote for NVivo 12.",
+    heading: "EndNote and NVivo license options",
+    intro: "Choose EndNote to organize references and build a bibliography. Choose NVivo to code interview transcripts and compare themes across sources. Joining an existing project? Include the version your colleagues use and whether you work on Windows or Mac so we can check compatibility before you order.",
     image: "assets/nvivo-qualitative-analysis-license-key.png",
     match: (product) => product.category === "Research Tools" || product.name.includes("EndNote") || product.name.includes("NVivo")
   }
