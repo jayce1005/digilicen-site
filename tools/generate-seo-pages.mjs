@@ -3095,8 +3095,19 @@ function jsonLd(data) {
   return JSON.stringify(data, null, 2).replaceAll("</", "<\\/");
 }
 
+const WORKFLOW_ALTERNATIVES = {
+  "3ds-max": ["maya", "revit", "inventor"],
+  maya: ["3ds-max", "fusion-360", "inventor"],
+  revit: ["revit-lt", "aec-collection", "3ds-max"],
+  "revit-lt": ["revit", "autocad-lt", "autocad-architecture"],
+  autocad: ["autocad-lt", "autocad-architecture", "autocad-mechanical"],
+  "autocad-lt": ["autocad", "revit-lt", "autocad-architecture"],
+  inventor: ["fusion-360", "autocad-mechanical", "3ds-max"],
+  "fusion-360": ["inventor", "autocad-mechanical", "3ds-max"]
+};
+
 function relatedProducts(product) {
-  const relatedSlugs = PRODUCT_SEO[product.slug]?.relatedProducts;
+  const relatedSlugs = PRODUCT_SEO[product.slug]?.relatedProducts ?? WORKFLOW_ALTERNATIVES[product.slug];
   if (relatedSlugs) return relatedSlugs.map((slug) => PRODUCTS.find((item) => item.slug === slug)).filter(Boolean);
 
   return PRODUCTS
