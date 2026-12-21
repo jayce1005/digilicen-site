@@ -2995,6 +2995,19 @@ function productOptionsHtml(product) {
 }
 
 const PRODUCT_SEO = {
+  "reseller-261-jetbrains-educational-pack-1-year-subscription": {
+    title: "JetBrains Educational Pack (1-Year Subscription)"
+  },
+  "jetbrains-ai-assistant-all-products-6-month": {
+    title: "JetBrains AI Assistant + All Products Pack (6 Months)",
+    description: "JetBrains AI Assistant + All Products Pack for 6 months: {price}. Ask DIGILICEN to confirm IDE coverage, AI usage limits and activation for your setup.",
+    lastmod: "2026-12-21",
+    faq: {
+      question: "Does multi-device use mean two developers can share one license?",
+      answer: "Do not assume a second device covers a second developer. For a laptop and desktop used by one person, specify one developer and both operating systems. For two developers, request a quote for two users and ask which IDEs and AI features each person can access."
+    },
+    categoryLink: { label: "Compare developer tools", href: "../categories/developer-tools-software-licenses" }
+  },
   "3ds-max": {
     title: "Autodesk 3ds Max 1-Year Commercial License",
     description: "Request an Autodesk 3ds Max 1-year commercial license for {price}. Confirm your Windows version, renderer, plug-ins, and delivery with DIGILICEN.",
@@ -3062,9 +3075,6 @@ const PRODUCT_SEO = {
 function productTitle(product) {
   if (PRODUCT_SEO[product.slug]?.title) {
     return `${PRODUCT_SEO[product.slug].title} | ${SITE_NAME}`;
-  }
-  if (product.name.includes("JetBrains")) {
-    return `JetBrains AI Assistant 6 Month License | ${SITE_NAME}`;
   }
   if (product.name.includes("EndNote")) {
     return `EndNote License Key Win/Mac | ${SITE_NAME}`;
