@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const API_BASE = "https://reseller.ado-besoft.com";
-const WITHDRAWN_SOURCE_IDS = new Set([43, 44]);
+const WITHDRAWN_SOURCE_IDS = new Set([43, 44, 315]);
 const PRICING_TIERS = [
   { maxGc: 3, multiplier: 6 },
   { maxGc: 10, multiplier: 4 },

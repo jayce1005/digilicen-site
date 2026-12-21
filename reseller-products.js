@@ -2460,55 +2460,6 @@ const RESELLER_PRODUCTS = [
     "image": "assets/catalog/reseller-314-chatprd-pro-12-months-official-coupon-code-activation-on-your-account.png"
   },
   {
-    "slug": "reseller-315-envato-elements-subscription",
-    "name": "Envato Elements subscription",
-    "category": "Design Tools",
-    "sourceCategory": "Design Tools",
-    "sourceId": 315,
-    "badge": "Envato Elements subscription",
-    "version": "Digital Subscription",
-    "term": "Multiple Options",
-    "price": "US$18.00-32.00",
-    "priceMin": 18,
-    "priceMax": 32,
-    "summary": "Envato Elements subscription digital product inquiry with 1 Month, 3 Months, 6 Months, 1 Year options. Confirm requirements, compatibility, delivery, warranty, and availability before payment.",
-    "alibaba": "",
-    "contactOnly": true,
-    "delivery": "Digital delivery after availability and order confirmation",
-    "available": true,
-    "availableCount": 70,
-    "requiresEmail": false,
-    "warrantyType": "confirm-before-order",
-    "warrantyDays": null,
-    "options": [
-      {
-        "term": "1 Month",
-        "monthCode": 1,
-        "priceUsd": 18,
-        "availableCount": 20
-      },
-      {
-        "term": "3 Months",
-        "monthCode": 3,
-        "priceUsd": 20,
-        "availableCount": 21
-      },
-      {
-        "term": "6 Months",
-        "monthCode": 6,
-        "priceUsd": 32,
-        "availableCount": 21
-      },
-      {
-        "term": "1 Year",
-        "monthCode": 12,
-        "priceUsd": 30,
-        "availableCount": 8
-      }
-    ],
-    "image": "assets/catalog/reseller-315-envato-elements-subscription.png"
-  },
-  {
     "slug": "reseller-316-freepik-subscription",
     "name": "Freepik subscription",
     "category": "Design Tools",
