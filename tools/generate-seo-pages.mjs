@@ -2995,6 +2995,18 @@ function productOptionsHtml(product) {
 }
 
 const PRODUCT_SEO = {
+  "reseller-309-anydesk-1-year-license-solo-remote-activation": {
+    title: "AnyDesk Solo 1-Year License | Remote Activation",
+    description: "AnyDesk Solo costs {price} for one year. Tell DIGILICEN how many devices you access and ask whether Solo fits your remote work setup before activation."
+  },
+  "reseller-310-anydesk-1-year-license-standard-remote-activation": {
+    title: "AnyDesk Standard 1-Year License | Remote Activation",
+    description: "AnyDesk Standard is listed at {price} for one year. Share your team size and peak simultaneous sessions to confirm connection needs and remote activation."
+  },
+  "reseller-311-anydesk-1-year-license-advanced-remote-activation": {
+    title: "AnyDesk Advanced 1-Year License | Remote Activation",
+    description: "AnyDesk Advanced is listed at {price} for one year. Ask DIGILICEN to confirm managed device limits, deployment requirements and remote activation steps."
+  },
   "reseller-261-jetbrains-educational-pack-1-year-subscription": {
     title: "JetBrains Educational Pack (1-Year Subscription)"
   },
