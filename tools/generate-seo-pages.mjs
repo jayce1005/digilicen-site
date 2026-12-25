@@ -3128,7 +3128,12 @@ const WORKFLOW_ALTERNATIVES = {
   "fusion-360": ["inventor", "autocad-mechanical", "3ds-max"]
 };
 
+const officeOneTime = PRODUCTS.filter((item) => [297, 18, 298, 299].includes(item.sourceId));
+
 function relatedProducts(product) {
+  if (officeOneTime.includes(product)) {
+    return officeOneTime.filter((item) => item !== product);
+  }
   const relatedSlugs = PRODUCT_SEO[product.slug]?.relatedProducts ?? WORKFLOW_ALTERNATIVES[product.slug];
   if (relatedSlugs) return relatedSlugs.map((slug) => PRODUCTS.find((item) => item.slug === slug)).filter(Boolean);
 
