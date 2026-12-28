@@ -76,6 +76,9 @@ const CATEGORY_PAGES = [
   }
 ];
 
+// Exclude account listings even when grouped under a software category.
+const NON_CORE_PRODUCT_SOURCE_IDS = new Set([2, 6, 17, 262, 288, 289, 290, 295, 296, 317, 323]);
+
 const RESELLER_CATEGORY_PAGES = [
   ["Design Tools", "design-tools-digital-products", "Design Tools and Digital Products"],
   ["Microsoft Office", "microsoft-office-windows-licenses", "Microsoft Office and Windows Licenses"],
@@ -86,7 +89,8 @@ const RESELLER_CATEGORY_PAGES = [
   ["VPN Tools", "vpn-tools-subscriptions", "VPN Tools and Subscriptions"],
   ["Remote Access", "remote-access-software", "Remote Access Software"]
 ].map(([category, slug, name]) => {
-  const first = PRODUCTS.find((product) => product.category === category);
+  const first = PRODUCTS.find((product) => product.category === category && isSeoEligibleProduct(product))
+    ?? PRODUCTS.find((product) => product.category === category);
   return {
     slug,
     name,
@@ -105,7 +109,6 @@ const NON_CORE_CATEGORY_SLUGS = new Set([
   "digital-account-services",
   "streaming-subscriptions"
 ]);
-const NON_CORE_PRODUCT_SOURCE_IDS = new Set([288, 289, 290]);
 
 function isSeoEligibleProduct(product) {
   return product.category !== "Account Services" &&
