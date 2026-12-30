@@ -3142,6 +3142,7 @@ function relatedProducts(product) {
 
   return PRODUCTS
     .filter((item) => item.slug !== product.slug && item.category === product.category)
+    .filter((item) => !isSeoEligibleProduct(product) || isSeoEligibleProduct(item))
     .slice(0, 3);
 }
 
